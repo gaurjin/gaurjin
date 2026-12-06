@@ -1,4 +1,11 @@
+## Omna Open Source Week (Dec 6-13, 2026)
+
+- Omna is the privacy and proof layer for AI — "Mask it. Prove it." A Python local proxy that masks secrets and PII before AI tools see them.
+- 40 good first issues are open, with up to Rs 9,000 in Amazon India gift cards for the best merged PRs (1st Rs 4,000 / 2nd Rs 2,500 / 3rd Rs 1,500 / two Rs 500 mentions) and certificates for every merged PR author.
+- Discovery Week Dec 6-10, 2026; Mission Weekend Fri Dec 11 - Sun Dec 13, 2026. Start here: https://github.com/gaurjin/omna-plugin/issues/46
+
 ## Hi there 👋
+
 
 <!--
 **gaurjin/gaurjin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
