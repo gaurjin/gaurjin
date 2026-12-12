@@ -1,23 +1,10 @@
-## Omna Open Source Week (Dec 6-13, 2026)
+## Hi, I'm Gaurav 👋
 
-- Omna is the privacy and proof layer for AI — "Mask it. Prove it." A Python local proxy that masks secrets and PII before AI tools see them.
-- 40 good first issues are open, with up to Rs 9,000 in Amazon India gift cards for the best merged PRs (1st Rs 4,000 / 2nd Rs 2,500 / 3rd Rs 1,500 / two Rs 500 mentions) and certificates for every merged PR author.
-- Mission Weekend is Dec 11-13, 2026. 12 of 20 contributors merged so far; 8 spots left. Start here: https://github.com/gaurjin/omna-plugin/issues/46
+I build [Omna](https://omna.dev), the privacy and proof layer for AI: "Mask it. Prove it."
+Omna hides secrets and personal data on your device before any AI or AI agent sees them, and gives you the report that proves it.
 
-## Hi there 👋
+### Omna Open Source Week: Mission Weekend, Dec 11-13, 2026
 
-
-<!--
-**gaurjin/gaurjin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 15 contributors have merged pull requests so far. The goal is 20 or more.
+- Good first issues are open, with up to Rs 9,000 in Amazon India gift cards for the best merged PRs (1st Rs 4,000 / 2nd Rs 2,500 / 3rd Rs 1,500 / two Rs 500 mentions) and a certificate for every merged PR author. Anyone, anywhere, is welcome to join for the certificate and the credit.
+- Start here: [CONTRIBUTING.md](https://github.com/gaurjin/omna-plugin/blob/main/CONTRIBUTING.md), then pick an issue from [the mission post](https://github.com/gaurjin/omna-plugin/issues/46).
